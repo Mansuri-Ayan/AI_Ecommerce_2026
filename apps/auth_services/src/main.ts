@@ -1,12 +1,17 @@
 #!/usr/bin/env tsx
 // @nx-target-name: serve
-import express from 'express';
+import express, { Request,Response } from 'express';
 
 const host = process.env.HOST ?? 'localhost';
 const port = process.env.PORT ? Number(process.env.PORT) : 3000;
 
 const app = express();
 
+app.get("/",(req:Request,res:Response)=>{
+  const abc = req.body;
+  console.log(abc)
+  res.send(`Working from port => ${port}`);
+})
 app.get('/', (req, res) => {
   res.send({ message: 'Hello API' });
 });

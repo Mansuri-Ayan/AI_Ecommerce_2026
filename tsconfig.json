@@ -8,6 +8,12 @@
     },
     {
       "path": "./apps/auth_services"
+    },
+    {
+      "path": "./apps/api_getaway-e2e"
+    },
+    {
+      "path": "./apps/api_getaway"
     }
   ]
 }

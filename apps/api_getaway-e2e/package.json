@@ -1,0 +1,25 @@
+{
+  "name": "@ai-ecommerce-2026/api_getaway-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@ai-ecommerce-2026/api_getaway"
+    ],
+    "targets": {
+      "e2e": {
+        "command": "jest --passWithNoTests",
+        "outputs": [
+          "{projectRoot}/test-output/jest/coverage"
+        ],
+        "dependsOn": [
+          "@ai-ecommerce-2026/api_getaway:build",
+          "@ai-ecommerce-2026/api_getaway:serve"
+        ],
+        "options": {
+          "cwd": "apps/api_getaway-e2e"
+        }
+      }
+    }
+  }
+}
