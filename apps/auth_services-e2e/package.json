@@ -1,0 +1,25 @@
+{
+  "name": "@ai-ecommerce-2026/auth_services-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@ai-ecommerce-2026/auth_services"
+    ],
+    "targets": {
+      "e2e": {
+        "command": "jest --passWithNoTests",
+        "outputs": [
+          "{projectRoot}/test-output/jest/coverage"
+        ],
+        "dependsOn": [
+          "@ai-ecommerce-2026/auth_services:build",
+          "@ai-ecommerce-2026/auth_services:serve"
+        ],
+        "options": {
+          "cwd": "apps/auth_services-e2e"
+        }
+      }
+    }
+  }
+}
