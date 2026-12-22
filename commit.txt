@@ -1,0 +1,28 @@
+commit 1 
+
+initial commit at 3 week ago 
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+commit 2 
+
+created api_getawy and auth_services at 2:47 29/11/2026
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+feat: add request rate limiting and Express middleware configuration
+
+Commit: 3
+Date: 22 December 2026
+Time: 09:34 AM IST (UTC+05:30)
+Status: No errors
+
+Changes:
+- Implemented request rate limiting based on user IP address.
+- Configured CORS for cross-origin requests.
+- Integrated cookie-parser middleware for handling cookies.
+- Configured HTTP headers and related middleware.
+- Extended the Express Request interface with a custom User type for improved TypeScript support.
+- Verified the implementation with no errors.
+
+-----------------------------------------------------------------------------------------------------------------------------------------
